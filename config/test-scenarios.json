@@ -1,0 +1,53 @@
+{
+  "scenarios": [
+    {
+      "id": "kotak-gain-all-variants",
+      "name": "Kotak Gain - All Plan Variants",
+      "insurer": "Kotak",
+      "product": "Kotak Gain",
+      "variants": [
+        {
+          "name": "Assured Income",
+          "fields": {
+            "planVariant": "Assured Income"
+          }
+        },
+        {
+          "name": "Wealth Creation",
+          "fields": {
+            "planVariant": "Wealth Creation"
+          }
+        },
+        {
+          "name": "Second Income",
+          "fields": {
+            "planVariant": "Second Income"
+          }
+        }
+      ],
+      "psmFields": {
+        "annualPremium": "50000",
+        "policyTerm": "10",
+        "premiumPaymentTerm": "5"
+      }
+    },
+    {
+      "id": "hdfc-sanchay-par",
+      "name": "HDFC Sanchay Par",
+      "insurer": "HDFC",
+      "product": "HDFC Sanchay Par",
+      "variants": [],
+      "psmFields": {
+        "annualPremium": "100000",
+        "policyTerm": "15",
+        "premiumPaymentTerm": "10"
+      }
+    }
+  ],
+  "defaultPSMFields": {
+    "dateOfBirth": "01/01/1990",
+    "gender": "Male",
+    "sumAssured": "1000000",
+    "annualPremium": "50000"
+  }
+}

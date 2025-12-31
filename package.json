@@ -1,0 +1,31 @@
+{
+  "name": "bima-agentic-tester",
+  "version": "1.0.0",
+  "description": "Agentic AI system for automated insurance portal testing with Gemini 1.5 Flash",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test:login": "node src/test-login.js",
+    "install:browsers": "npx playwright install chromium"
+  },
+  "keywords": [
+    "agentic-ai",
+    "automation",
+    "insurance",
+    "testing",
+    "gemini"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "playwright": "^1.48.0",
+    "winston": "^3.17.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2"
+  }
+}
